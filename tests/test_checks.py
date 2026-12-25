@@ -59,3 +59,7 @@ def test_config_matches_download_script():
     root = Path(__file__).resolve().parents[1]; script = (root/"src"/"00_download_data.sh").read_text()
     commits = json.loads((root/"config"/"experiment.json").read_text())["data_commits"]
     assert all(re.search(rf"fetch {n}\s+\S+\s+{c}\b", script) for n, c in commits.items())
+
+def test_refusal_repair_history():
+    h = read("seeded_faults_history.csv"); h = h[h.test == "approval replaced by a refusal"]
+    assert (h[h.version == "before repair"].found == 0).all() and (h[h.version == "after repair"].found == h[h.version == "after repair"].cases).all()

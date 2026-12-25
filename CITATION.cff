@@ -6,5 +6,7 @@ authors:
   - family-names: Alshammari
     given-names: Abeer Saleh
     orcid: https://orcid.org/0009-0003-9379-2667
+version: 1.0.0
+date-released: 2026-12-25
 license: MIT
 repository-code: https://github.com/abeersss/board-oversight-agentic-ai

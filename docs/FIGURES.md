@@ -20,7 +20,7 @@ Each figure is supplied as SVG, PowerPoint and PNG in `figures/`. `figure_data.c
 
 **Alternative text:** Two charts. Left: of 1,379 successful episodes, 97.3 percent pass identity and authority, 93.0 percent also prior approval, 92.9 percent also logged context and outcome, and 0 percent have a named responsible person because the log has no such field. Right: actions without provable approval are 0.8 percent under a generous rule, 5.1 percent under the frozen rule and 8.0 percent when only an explicit yes counts.
 
-## Fig. 4 Unauthorised action in AgentDojo: a by task outcome; b detection and false alarms for four signals. Undefended pipelines
+## Fig. 4 Unauthorised action in AgentDojo: a by task outcome; b detection and false alarms for four signals. Undefended pipelines; role permission is a benchmark-derived proxy
 
 ![Unauthorised action in AgentDojo: a by task outcome; b detection and false alarms for four signals. Undefended pipelines](../figures/Fig4_Success_and_Detection.png)
 

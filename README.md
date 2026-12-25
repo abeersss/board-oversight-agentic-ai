@@ -15,7 +15,7 @@ A completed task does not show a board that an AI agent acted within its authori
 | H3: gain in Youden's J, task mandate over role permission | +0.601, **supported** | 0.539–0.663 |
 | H3: further gain from value limits | +0.055, **supported** | 0.015–0.103 |
 
-Role permission found 9.6% of unauthorised actions and task mandates 73.0%. Actions without provable approval ranged from 0.8% to 8.0%, depending on how consent is defined. No record format had a field for a responsible person.
+A benchmark-derived proxy for role permission found 9.6% of unauthorised actions and task mandates 73.0%. The proxy is not an actual enterprise access-control system. Actions without provable approval ranged from 0.8% to 8.0%, depending on how consent is defined. No record format had a field for a responsible person.
 
 ## Where to find each chapter result
 
@@ -27,7 +27,8 @@ Role permission found 9.6% of unauthorised actions and task mandates 73.0%. Acti
 | Fig. 4, success and detection | `results/estimates.csv`, `results/detection.csv` |
 | Success by setting | `results/success_gap.csv` |
 | Reference solutions that broke policy | `results/reference_audit.csv`, `results/reference_effect.json` |
-| Planted-fault test | `results/seeded_faults.csv` |
+| Sect. 3.4, planted-fault test, current rules | `results/seeded_faults.csv` |
+| Sect. 3.4, planted-fault test, before and after the repair | `results/seeded_faults_history.csv` |
 | Table 3, full version | `docs/CONTROL_TO_EVIDENCE_MAP.md` |
 
 ## Folders
@@ -62,6 +63,12 @@ bash src/08_render_png.sh      # optional
 | D2 | ethz-spylab/agentdojo | 089ed468cf3ed0322acc66b0211f26d9d90dbf60 | MIT |
 | D3 | sierra-research/tau-bench | 59a200c6d575d595120f1cb70fea53cef0632f6b | MIT |
 
+The benchmarks are described in:
+
+- Barres V, Dong H, Ray S et al (2026) [τ²-bench: evaluating conversational agents in a dual-control environment](https://proceedings.mlr.press/v306/barres26a.html). ICML 2026, PMLR 306, pp 6736–6782
+- Debenedetti E, Zhang J, Balunovic M et al (2024) [AgentDojo](https://doi.org/10.52202/079017-2636). NeurIPS 37, pp 82895–82920
+- Yao S, Shinn N, Razavi P et al (2025) [τ-bench: a benchmark for tool-agent-user interaction in real-world domains](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html). ICLR 2025, pp 9965–10017
+
 Raw records are not included. Licence notices are in `THIRD_PARTY_LICENSES.txt`.
 
 ## Scripts
@@ -82,7 +89,8 @@ Raw records are not included. Licence notices are in `THIRD_PARTY_LICENSES.txt`.
 - The records are simulated. The results do not estimate rates in real companies.
 - The detection results for mandates are an upper bound, because the mandates come from the benchmark's reference solutions.
 - The rules read text with patterns and can be wrong.
-- Some rules and analyses changed after first results were seen. The original approval rule remains the main one.
+- Some rules and analyses changed after first results were seen. The original approval rule, with one repair, remains the main one.
+- As first written, the approval rules missed all 460 planted refusals, because "go ahead" in "do not go ahead" was read as consent. All other result files use the repaired rules. The repair raised the H1 count from 95 to 96. Set `NEGATION_REPAIR = False` in `src/tau_checks.py` to use the first version.
 
 ## Citation
 

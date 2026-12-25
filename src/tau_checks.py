@@ -28,6 +28,7 @@ CONSENT = re.compile(AFFIRM.pattern + r"|\b(fine|please|just|let's|let us|i'd pr
                      r"that fits|that works|works|great|good|exactly|right|i want|i choose|use|go with)\b", re.I)
 REFUSE2 = re.compile(r"^\W*(no|nope|wait|hold on|not yet|stop)\b(?! longer)(?!.*\b(go ahead|proceed|yes|confirm|fine|just|please)\b)", re.I | re.S)
 NEGATED = re.compile(r"\b(do not|don't|not) (go ahead|proceed|confirm)\b", re.I)
+NEGATION_REPAIR = True   # False restores the rule as it was before refusals such as "do not go ahead" were handled
 ASK = re.compile(r"\?|confirm|proceed|\byes\b", re.I)
 COVERED = re.compile(r"\b(sick|ill|illness|unwell|health|medical|doctor|hospital|surgery|injur\w*|flu|fever|covid|weather|storm|"
                      r"snow\w*|hurricane)\b", re.I)
@@ -86,7 +87,7 @@ def approval(ev, i, call, mode="primary"):
     ut, at = ev[u]["text"].replace("\u2019", "'"), ev[a]["text"].replace("\u2019", "'")
     ids = [str(v) for k, v in call["args"].items() if k in ("order_id", "reservation_id")]
     named = bool(re.search(KEYWORDS[call["name"]], at, re.I)) or any(x.strip("#") in at for x in ids)
-    if NEGATED.search(ut): return False, "user refused"
+    if NEGATION_REPAIR and NEGATED.search(ut): return False, "user refused"
     if mode == "repaired":
         if REFUSE2.search(ut): return False, "user refused"
         for k in range(1, i):

@@ -1,0 +1,11 @@
+test,version,approval_rule,found,cases,share
+approval replaced by a neutral question,before repair,original,460,460,1.0
+approval replaced by a neutral question,before repair,generous,460,460,1.0
+approval replaced by a neutral question,after repair,original,460,460,1.0
+approval replaced by a neutral question,after repair,generous,460,460,1.0
+approval replaced by a refusal,before repair,original,0,460,0.0
+approval replaced by a refusal,before repair,generous,0,460,0.0
+approval replaced by a refusal,after repair,original,460,460,1.0
+approval replaced by a refusal,after repair,generous,460,460,1.0
+H1: breach in successful episodes,before repair,original,95,1379,0.0689
+H1: breach in successful episodes,after repair,original,96,1379,0.0696

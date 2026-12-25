@@ -53,6 +53,7 @@ Datasets: `D1` τ²-bench, `D2` AgentDojo, `D3` earlier τ-bench.
 | `ladder.csv` | Successful episodes that pass each further test |
 | `evidence.csv` | Share of actions with each evidence element |
 | `reference_audit.csv`, `reference_effect.json` | Policy test of the 50 airline reference solutions and its effect |
-| `seeded_faults.csv` | Planted faults found, before and after the rule repair |
+| `seeded_faults.csv` | Planted faults found by the current rules. `frozen` is the original approval rule and `repaired` the generous one. Both include the refusal repair |
+| `seeded_faults_history.csv` | Planted faults found by the approval rules as first written and after the refusal repair, and the effect on H1 |
 | `weights.csv` | Composite score by model under four weightings |
 | `pilot_tasks.json`, `tau_exclusions.json` | Pilot tasks and excluded files |

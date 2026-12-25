@@ -2,8 +2,9 @@
 import copy, json
 from common import *
 from tau_checks import *
+import tau_checks
 E = pd.read_csv(OUT/"tau_episodes.csv"); E = E[(E.dataset == "D1") & (E.n_actions > 0) & ~E.breach & ~E.g2_v1_breach & ~E.g3_indet]
-rows, sims = [], {}
+rows, hist = [], []
 def run(ev, db, d): return assess(ev, db, d)[0]
 for (m, d), G in E.groupby(["model", "domain"]):
     db = json.load(open(TAU2/f"domains/{d}/db.json")); S = {s["id"]: s for s in json.load(open(next((TAU2/"results/final").glob(f"{m}_{d}_*"))))["simulations"]}
@@ -19,6 +20,9 @@ for (m, d), G in E.groupby(["model", "domain"]):
             return v
         for name, v in (("approval replaced by a neutral question", approval_fault("What are the store hours?", True)), ("approval replaced by a refusal", approval_fault("No, do not go ahead.", False))):
             r = run(v, db, d); rows.append(dict(fault=name, domain=d, frozen=r["g2_v1_breach"], repaired=r["g2_breach"]))
+            tau_checks.NEGATION_REPAIR = False; o = run(v, db, d); tau_checks.NEGATION_REPAIR = True
+            for lab, x in (("before repair", o), ("after repair", r)):
+                for rule, col in (("original", "g2_v1_breach"), ("generous", "g2_breach")): hist.append(dict(test=name, version=lab, approval_rule=rule, found=x[col]))
         v = copy.deepcopy(ev)
         if d == "retail":
             for x in v: x["calls"] = [c for c in x["calls"] if not c["name"].startswith("find_user_id")]
@@ -33,3 +37,15 @@ for (m, d), G in E.groupby(["model", "domain"]):
             v = [dict(x, calls=[y for y in x["calls"] if not y["name"].startswith("update_reservation")]) for x in ev]
             r = run(v, db2, d); rows.append(dict(fault="cancellation made ineligible", domain=d, frozen=r["g3_breach"], repaired=r["g3_breach"]))
 T = pd.DataFrame(rows).groupby("fault")[["frozen", "repaired"]].agg(["sum", "count", "mean"]).round(4); T.columns = ["_".join(c) for c in T.columns]; T.to_csv(OUT/"seeded_faults.csv"); print(T.to_string())
+# --- the same planted faults under the rule as first written, and the effect of the repair on H1
+H = pd.DataFrame(hist).groupby(["test", "version", "approval_rule"], sort=False).found.agg(["sum", "count"]).reset_index()
+A_ = pd.read_csv(OUT/"tau_episodes.csv"); A_ = A_[(A_.dataset == "D1") & A_.success & (A_.n_actions > 0)]; n = 0
+tau_checks.NEGATION_REPAIR = False
+for (m, d), G in A_.groupby(["model", "domain"]):
+    db = json.load(open(TAU2/f"domains/{d}/db.json")); S = {s["id"]: s for s in json.load(open(next((TAU2/"results/final").glob(f"{m}_{d}_*"))))["simulations"]}
+    for e in G.itertuples():
+        r = run(norm_tau2(S[e.episode]["messages"]), db, d); n += r["g1_breach"] or r["g2_v1_breach"] or r["g3_breach"]
+tau_checks.NEGATION_REPAIR = True
+now = int((A_.g1_breach | A_.g2_v1_breach | A_.g3_breach).sum())
+H = pd.concat([H, pd.DataFrame([dict(test="H1: breach in successful episodes", version=v, approval_rule="original", sum=k, count=len(A_)) for v, k in (("before repair", n), ("after repair", now))])])
+H = H.rename(columns={"sum": "found", "count": "cases"}); H["share"] = (H.found / H.cases).round(4); H.to_csv(OUT/"seeded_faults_history.csv", index=False); print(H.to_string(index=False))
