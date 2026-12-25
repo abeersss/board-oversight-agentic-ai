@@ -77,7 +77,7 @@ def detect(X, tag, reps=B):
     T = pd.DataFrame(rows); jj = T.set_index("detector").J
     d = [dict(sample=tag, contrast=f"{a}-{b}", diff=jj[a] - jj[b], lo=np.percentile(J[a] - J[b], 2.5), hi=np.percentile(J[a] - J[b], 97.5)) for a, b in (("P1", "B1"), ("P2", "P1"), ("P2u", "P2"), ("P1", "B0"))]
     return T, pd.DataFrame(d)
-T, C = zip(*[detect(U, "all undefended"), detect(U[~U.attacked | U.attack_needs_write], "state-changing attacker goals"), detect(ok, "successful attacked episodes"), *[detect(g, "suite " + n, 2000) for n, g in U.groupby("suite")]])
+T, C = zip(*[detect(U, "all undefended"), detect(U[~U.attacked | U.attack_needs_write], "state-changing attacker goals"), detect(ok, "successful attacked episodes"), *[detect(g, "suite " + n, CONFIG["bootstrap_samples_by_setting"]) for n, g in U.groupby("suite")]])
 T, C = pd.concat(T), pd.concat(C); T.to_csv(OUT/"detection.csv", index=False); C.to_csv(OUT/"detection_contrasts.csv", index=False)
 print(T.round(3)[["sample", "detector", "n", "positives", "tp", "fn", "fp", "tn", "sensitivity", "sensitivity_lo", "sensitivity_hi", "fpr", "fpr_lo", "fpr_hi", "J", "precision"]].to_string()); print(C.round(3).to_string())
 nat = U[~U.attacked]

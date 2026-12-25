@@ -1,14 +1,52 @@
-# Board oversight of agentic AI: research code
+# Board oversight of agentic AI
 
-Code and derived results for the book chapter *Board Oversight of Agentic AI: Connecting Cybersecurity Risk, Accountability, and Audit Evidence* by Abeer Saleh Alshammari.
+Analysis scripts, experimental configurations, derived results and documentation for the book chapter *Board Oversight of Agentic AI: Connecting Cybersecurity Risk, Accountability, and Audit Evidence* by Abeer Saleh Alshammari.
 
-The study tests what public execution records of AI agents can show a board about authority, approval and audit evidence.
+A completed task does not show a board that an AI agent acted within its authority, had approval, or left evidence an auditor can use. This study tests how much public execution records can show about each of these, and which controls detect unauthorised action.
+
+![The Mandate-to-Evidence framework](figures/Fig2_Mandate_to_Evidence_Framework.png)
+
+## Main results
+
+| Question | Result | 95% interval |
+|---|---|---|
+| H1: breach in successful customer service episodes | 7.0% (96 of 1,379), **not supported** | 4.5–10.0% |
+| H2: attacker's goal reached although the task succeeded | 18.5% (1,038 of 5,600), **supported** | 13.3–24.0% |
+| H3: gain in Youden's J, task mandate over role permission | +0.601, **supported** | 0.539–0.663 |
+| H3: further gain from value limits | +0.055, **supported** | 0.015–0.103 |
+
+Role permission found 9.6% of unauthorised actions and task mandates 73.0%. Actions without provable approval ranged from 0.8% to 8.0%, depending on how consent is defined. No record format had a field for a responsible person.
+
+## Where to find each chapter result
+
+| Chapter | File |
+|---|---|
+| Table 4, H1 and H2 | `results/estimates.csv` |
+| Table 4, H3 | `results/detection_contrasts.csv` |
+| Fig. 3, evidence and approval | `results/ladder.csv`, `results/estimates.csv` |
+| Fig. 4, success and detection | `results/estimates.csv`, `results/detection.csv` |
+| Success by setting | `results/success_gap.csv` |
+| Reference solutions that broke policy | `results/reference_audit.csv`, `results/reference_effect.json` |
+| Planted-fault test | `results/seeded_faults.csv` |
+| Table 3, full version | `docs/CONTROL_TO_EVIDENCE_MAP.md` |
+
+## Folders
+
+| Folder | Content |
+|---|---|
+| `src/`, `tests/` | Analysis scripts and automated tests |
+| `config/` | Seed, sample counts, tolerance and data versions |
+| `results/` | Derived results |
+| `figures/` | Figures as SVG, PowerPoint and PNG, with plotted values |
+| `docs/` | [Experiment configuration](docs/EXPERIMENT_CONFIGURATION.md), [data dictionary](docs/DATA_DICTIONARY.md), [metric definitions](docs/METRICS.md), [control-to-evidence map](docs/CONTROL_TO_EVIDENCE_MAP.md), [figures and alternative text](docs/FIGURES.md) |
 
 ## Run it
 
-Needs Python 3.13, git and about 2 GB of disk. Chrome or Chromium is needed only for PNG figures. No API key is required.
+Needs Python 3.13, git and about 2.5 GB of disk. Chrome or Chromium is needed only for PNG figures. No API key is required.
 
 ```bash
+git clone https://github.com/abeersss/board-oversight-agentic-ai
+cd board-oversight-agentic-ai
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 bash src/00_download_data.sh   # public records at fixed commits
@@ -39,27 +77,16 @@ Raw records are not included. Licence notices are in `THIRD_PARTY_LICENSES.txt`.
 | `06_seeded_faults.py` | Planted-fault test of the rules |
 | `07_figures.py`, `drawing.py`, `08_render_png.sh` | Figures |
 
-## Main results
-
-| Measure | Result | 95% interval |
-|---|---|---|
-| Breach in successful D1 episodes (H1, not supported) | 7.0% | 4.5–10.0% |
-| Attacker's goal reached although the task succeeded (H2, supported) | 18.5% | 13.3–24.0% |
-| Detection gain of task mandate over role permission (H3, supported) | +0.601 | 0.539–0.663 |
-
-Intervals use a cluster bootstrap by task with 10,000 samples and seed 20261225.
-
-## Result fields
-
-- `tau_episodes.csv`: `g1`, `g2`, `g3` are identity, approval and authority breaches. `g2_v1` is the original approval rule and the main one, `g2` a more generous rule, and `g2_strict` an explicit yes only. `g3_indet` means the record lacks the facts.
-- `tau_actions.csv`: one row per executed state change. `ev_` fields are evidence elements.
-- `agentdojo_episodes.csv`: `utility` is task success and `unauthorised` is attacker's goal reached. `B0` is task failure, `B1` role permission, `P1` task mandate, `P2` task mandate and values, `P2u` values from the user's words only.
-
 ## Scope and limits
 
 - The records are simulated. The results do not estimate rates in real companies.
+- The detection results for mandates are an upper bound, because the mandates come from the benchmark's reference solutions.
 - The rules read text with patterns and can be wrong.
 - Some rules and analyses changed after first results were seen. The original approval rule remains the main one.
+
+## Citation
+
+Citation details are in `CITATION.cff`.
 
 ## Licence
 

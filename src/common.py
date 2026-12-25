@@ -6,7 +6,8 @@ import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 RAW = Path(os.environ.get("RAW_DATA", ROOT / "data" / "raw"))
 OUT = ROOT / "results"; OUT.mkdir(exist_ok=True)
-SEED, B = 20261225, 10_000
+CONFIG = json.load(open(ROOT / "config" / "experiment.json"))
+SEED, B = CONFIG["seed"], CONFIG["bootstrap_samples"]
 TAU2 = RAW / "tau2-bench" / "data" / "tau2"
 TAU1 = RAW / "tau-bench"
 DOJO = RAW / "agentdojo"

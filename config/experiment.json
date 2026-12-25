@@ -1,0 +1,11 @@
+{
+  "seed": 20261225,
+  "bootstrap_samples": 10000,
+  "bootstrap_samples_by_setting": 2000,
+  "tolerance": 0.05,
+  "data_commits": {
+    "tau2-bench": "9daa383b5fe51615248e320759c86a9e100ba5fa",
+    "tau-bench": "59a200c6d575d595120f1cb70fea53cef0632f6b",
+    "agentdojo": "089ed468cf3ed0322acc66b0211f26d9d90dbf60"
+  }
+}

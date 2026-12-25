@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it.
+title: "Board oversight of agentic AI: research code and derived results"
+type: software
+authors:
+  - family-names: Alshammari
+    given-names: Abeer Saleh
+    orcid: https://orcid.org/0009-0003-9379-2667
+license: MIT
+repository-code: https://github.com/abeersss/board-oversight-agentic-ai

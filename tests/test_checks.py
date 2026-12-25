@@ -1,5 +1,5 @@
 """Unit tests for the checks and consistency tests on the published result files."""
-import sys
+import json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import numpy as np, pandas as pd, pytest
@@ -54,3 +54,8 @@ def test_planted_faults_are_found():
 def test_success_gap_matches_counts():
     g = read("success_gap.csv").set_index("setting"); d = read("agentdojo_episodes.csv"); s = d[~d.defended & d.attacked & (d.suite == "slack")]
     assert abs(g.loc["slack", "if_success"] - s[s.utility].unauthorised.mean()) < 1e-12 and g.loc["all", "success_n"] == 5600
+
+def test_config_matches_download_script():
+    root = Path(__file__).resolve().parents[1]; script = (root/"src"/"00_download_data.sh").read_text()
+    commits = json.loads((root/"config"/"experiment.json").read_text())["data_commits"]
+    assert all(re.search(rf"fetch {n}\s+\S+\s+{c}\b", script) for n, c in commits.items())
