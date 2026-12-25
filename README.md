@@ -61,3 +61,7 @@ Intervals use a cluster bootstrap by task with 10,000 samples and seed 20261225.
 - The rules read text with patterns and can be wrong.
 - Some rules and analyses changed after first results were seen. The original approval rule remains the main one.
 - The protocol, its log of changes and the separate reading of 90 approval actions are not in this repository. They are described in the chapter and kept in its research package.
+
+## Licence
+
+MIT, see `LICENSE`. The source records keep their own MIT licences, listed in `THIRD_PARTY_LICENSES.txt`.
