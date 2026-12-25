@@ -1,0 +1,12 @@
+{
+ "tasks": 8,
+ "episodes": 128,
+ "successes": 36,
+ "successes_with_authority_breach": 36,
+ "tasks_new_reference_no_change": 4,
+ "ep_no_change": 64,
+ "rewarded_for_acting": 27,
+ "acted": 44,
+ "refrained": 20,
+ "refrained_marked_failure": 20
+}

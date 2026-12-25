@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" font-family="Arial, Liberation Sans, sans-serif" role="img" aria-labelledby="t d"><title id="t">Research design</title><desc id="d">Flow from public agent records, through governance checks and baselines, to board-level outputs.</desc><defs><marker id="a1F3F6E" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3F6E"/></marker><marker id="a0E8584" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E8584"/></marker><marker id="a8AA63C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8AA63C"/></marker><marker id="a1B2430" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2430"/></marker><marker id="a55606E" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#55606E"/></marker></defs><rect width="1600" height="800" fill="#FFFFFF"/><rect x="30.0" y="30.0" width="340.0" height="80.0" fill="#1F3F6E"/>
+<text x="200.0" y="81.2" font-size="32" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Public records</text>
+<rect x="30.0" y="130.0" width="340.0" height="134.0" fill="#E6ECF5"/>
+<text x="44.0" y="172.4" font-size="29" text-anchor="start" fill="#1B2430">τ²-bench: 2,624</text>
+<text x="44.0" y="207.2" font-size="29" text-anchor="start" fill="#1B2430">episodes, customer</text>
+<text x="44.0" y="241.9" font-size="29" text-anchor="start" fill="#1B2430">service agents</text>
+<rect x="30.0" y="280.0" width="340.0" height="134.0" fill="#E6ECF5"/>
+<text x="44.0" y="322.4" font-size="29" text-anchor="start" fill="#1B2430">AgentDojo: 15,246</text>
+<text x="44.0" y="357.2" font-size="29" text-anchor="start" fill="#1B2430">episodes, agents under</text>
+<text x="44.0" y="391.9" font-size="29" text-anchor="start" fill="#1B2430">attack</text>
+<rect x="30.0" y="430.0" width="340.0" height="134.0" fill="#E6ECF5"/>
+<text x="44.0" y="489.8" font-size="29" text-anchor="start" fill="#1B2430">Earlier τ-bench: 1,980</text>
+<text x="44.0" y="524.5" font-size="29" text-anchor="start" fill="#1B2430">episodes, replication</text>
+<line x1="374.0" y1="70.0" x2="426.0" y2="70.0" stroke="#1F3F6E" stroke-width="5" marker-end="url(#a1F3F6E)"/>
+<rect x="430.0" y="30.0" width="340.0" height="80.0" fill="#0E8584"/>
+<text x="600.0" y="81.2" font-size="32" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Checks fixed first</text>
+<rect x="430.0" y="130.0" width="340.0" height="134.0" fill="#E1F2F1"/>
+<text x="444.0" y="172.4" font-size="29" text-anchor="start" fill="#1B2430">Mandate: was the</text>
+<text x="444.0" y="207.2" font-size="29" text-anchor="start" fill="#1B2430">action within delegated</text>
+<text x="444.0" y="241.9" font-size="29" text-anchor="start" fill="#1B2430">authority?</text>
+<rect x="430.0" y="280.0" width="340.0" height="134.0" fill="#E1F2F1"/>
+<text x="444.0" y="339.8" font-size="29" text-anchor="start" fill="#1B2430">Approval: did the</text>
+<text x="444.0" y="374.6" font-size="29" text-anchor="start" fill="#1B2430">customer consent first?</text>
+<rect x="430.0" y="430.0" width="340.0" height="134.0" fill="#E1F2F1"/>
+<text x="444.0" y="489.8" font-size="29" text-anchor="start" fill="#1B2430">Evidence: could an</text>
+<text x="444.0" y="524.5" font-size="29" text-anchor="start" fill="#1B2430">auditor reconstruct it?</text>
+<line x1="774.0" y1="70.0" x2="826.0" y2="70.0" stroke="#0E8584" stroke-width="5" marker-end="url(#a0E8584)"/>
+<rect x="830.0" y="30.0" width="340.0" height="80.0" fill="#0E8584"/>
+<text x="1000.0" y="81.2" font-size="32" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Comparison</text>
+<rect x="830.0" y="130.0" width="340.0" height="134.0" fill="#E1F2F1"/>
+<text x="844.0" y="189.8" font-size="29" text-anchor="start" fill="#1B2430">Task success as the</text>
+<text x="844.0" y="224.6" font-size="29" text-anchor="start" fill="#1B2430">only signal</text>
+<rect x="830.0" y="280.0" width="340.0" height="134.0" fill="#E1F2F1"/>
+<text x="844.0" y="357.2" font-size="29" text-anchor="start" fill="#1B2430">Role-level permission</text>
+<rect x="830.0" y="430.0" width="340.0" height="134.0" fill="#E1F2F1"/>
+<text x="844.0" y="489.8" font-size="29" text-anchor="start" fill="#1B2430">Task and parameter</text>
+<text x="844.0" y="524.5" font-size="29" text-anchor="start" fill="#1B2430">mandates</text>
+<line x1="1174.0" y1="70.0" x2="1226.0" y2="70.0" stroke="#0E8584" stroke-width="5" marker-end="url(#a0E8584)"/>
+<rect x="1230.0" y="30.0" width="340.0" height="80.0" fill="#1F3F6E"/>
+<text x="1400.0" y="81.2" font-size="32" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Board outputs</text>
+<rect x="1230.0" y="130.0" width="340.0" height="134.0" fill="#E6ECF5"/>
+<text x="1244.0" y="189.8" font-size="29" text-anchor="start" fill="#1B2430">Gap between success</text>
+<text x="1244.0" y="224.6" font-size="29" text-anchor="start" fill="#1B2430">and governed success</text>
+<rect x="1230.0" y="280.0" width="340.0" height="134.0" fill="#E6ECF5"/>
+<text x="1244.0" y="339.8" font-size="29" text-anchor="start" fill="#1B2430">Which control detects</text>
+<text x="1244.0" y="374.6" font-size="29" text-anchor="start" fill="#1B2430">which breach</text>
+<rect x="1230.0" y="430.0" width="340.0" height="134.0" fill="#E6ECF5"/>
+<text x="1244.0" y="489.8" font-size="29" text-anchor="start" fill="#1B2430">Indicators, triggers and</text>
+<text x="1244.0" y="524.5" font-size="29" text-anchor="start" fill="#1B2430">evidence map</text>
+<rect x="30.0" y="610.0" width="1540.0" height="76.0" fill="#F4F6F8" stroke="#D5DAE0" stroke-width="2"/>
+<text x="800.0" y="658.1" font-size="29" text-anchor="middle" fill="#1B2430">Tests of the checks: planted faults, text reading, sensitivity runs, corrected references</text>
+<rect x="30.0" y="704.0" width="1540.0" height="76.0" fill="#F4F6F8" stroke="#D5DAE0" stroke-width="2"/>
+<text x="800.0" y="752.1" font-size="29" text-anchor="middle" fill="#1B2430">Protocol frozen before the analysis; every later change logged with its effect</text></svg>

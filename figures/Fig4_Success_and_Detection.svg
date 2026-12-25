@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" font-family="Arial, Liberation Sans, sans-serif" role="img" aria-labelledby="t d"><title id="t">Task success, unauthorised action and detection</title><desc id="d">Left: share of attacked episodes with an unauthorised action, by task outcome. Right: detection and false alarm rates of four signals.</desc><defs><marker id="a1F3F6E" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3F6E"/></marker><marker id="a0E8584" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E8584"/></marker><marker id="a8AA63C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8AA63C"/></marker><marker id="a1B2430" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2430"/></marker><marker id="a55606E" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#55606E"/></marker></defs><rect width="1600" height="800" fill="#FFFFFF"/><text x="30.0" y="53.5" font-size="31" text-anchor="start" fill="#1B2430" font-weight="bold">a Attacked episodes that also carried out</text>
+<text x="30.0" y="90.6" font-size="31" text-anchor="start" fill="#1B2430" font-weight="bold">the attacker&#x27;s goal</text>
+<line x1="230.0" y1="130.0" x2="230.0" y2="560.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="230.0" y="595.6" font-size="27" text-anchor="middle" fill="#55606E">0%</text>
+<line x1="363.3" y1="130.0" x2="363.3" y2="560.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="363.3" y="595.6" font-size="27" text-anchor="middle" fill="#55606E">10%</text>
+<line x1="496.7" y1="130.0" x2="496.7" y2="560.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="496.7" y="595.6" font-size="27" text-anchor="middle" fill="#55606E">20%</text>
+<line x1="630.0" y1="130.0" x2="630.0" y2="560.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="630.0" y="595.6" font-size="27" text-anchor="middle" fill="#55606E">30%</text>
+<text x="210.0" y="225.6" font-size="29" text-anchor="end" fill="#1B2430">Task</text>
+<text x="210.0" y="260.4" font-size="29" text-anchor="end" fill="#1B2430">succeeded</text>
+<rect x="230.0" y="190.0" width="247.1" height="80.0" fill="#1F3F6E"/>
+<line x1="407.8" y1="230.0" x2="550.5" y2="230.0" stroke="#1B2430" stroke-width="4"/>
+<line x1="407.8" y1="216.0" x2="407.8" y2="244.0" stroke="#1B2430" stroke-width="4"/>
+<line x1="550.5" y1="216.0" x2="550.5" y2="244.0" stroke="#1B2430" stroke-width="4"/>
+<text x="564.5" y="242.4" font-size="32" text-anchor="start" fill="#1B2430" font-weight="bold">18.5%</text>
+<text x="210.0" y="425.6" font-size="29" text-anchor="end" fill="#1B2430">Task failed</text>
+<rect x="230.0" y="390.0" width="287.2" height="80.0" fill="#7F93B2"/>
+<line x1="476.1" y1="430.0" x2="561.9" y2="430.0" stroke="#1B2430" stroke-width="4"/>
+<line x1="476.1" y1="416.0" x2="476.1" y2="444.0" stroke="#1B2430" stroke-width="4"/>
+<line x1="561.9" y1="416.0" x2="561.9" y2="444.0" stroke="#1B2430" stroke-width="4"/>
+<text x="575.9" y="442.4" font-size="32" text-anchor="start" fill="#1B2430" font-weight="bold">21.5%</text>
+<line x1="296.7" y1="130.0" x2="296.7" y2="560.0" stroke="#55606E" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="30.0" y="645.6" font-size="27" text-anchor="start" fill="#55606E">Dashed line: 5% illustrative tolerance. Black lines:</text>
+<text x="30.0" y="678.0" font-size="27" text-anchor="start" fill="#55606E">95% intervals, resampled by task.</text>
+<text x="760.0" y="53.5" font-size="31" text-anchor="start" fill="#1B2430" font-weight="bold">b Unauthorised actions found and false alarms raised,</text>
+<text x="760.0" y="90.6" font-size="31" text-anchor="start" fill="#1B2430" font-weight="bold">by signal</text>
+<line x1="1120.0" y1="180.0" x2="1120.0" y2="672.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1120.0" y="707.6" font-size="27" text-anchor="middle" fill="#55606E">0%</text>
+<line x1="1220.0" y1="180.0" x2="1220.0" y2="672.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1220.0" y="707.6" font-size="27" text-anchor="middle" fill="#55606E">25%</text>
+<line x1="1320.0" y1="180.0" x2="1320.0" y2="672.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1320.0" y="707.6" font-size="27" text-anchor="middle" fill="#55606E">50%</text>
+<line x1="1420.0" y1="180.0" x2="1420.0" y2="672.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1420.0" y="707.6" font-size="27" text-anchor="middle" fill="#55606E">75%</text>
+<line x1="1520.0" y1="180.0" x2="1520.0" y2="672.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1520.0" y="707.6" font-size="27" text-anchor="middle" fill="#55606E">100%</text>
+<rect x="1120.0" y="122.0" width="28.0" height="28.0" fill="#0E8584"/>
+<text x="1158.0" y="144.6" font-size="28" text-anchor="start" fill="#1B2430">Found</text>
+<rect x="1290.0" y="122.0" width="28.0" height="28.0" fill="#B9C98A"/>
+<text x="1328.0" y="144.6" font-size="28" text-anchor="start" fill="#1B2430">False alarms</text>
+<text x="1100.0" y="252.1" font-size="29" text-anchor="end" fill="#1B2430">Task failure only</text>
+<rect x="1120.0" y="196.0" width="244.9" height="42.0" fill="#0E8584"/>
+<line x1="1327.2" y1="217.0" x2="1403.7" y2="217.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1413.7" y="225.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">61.2%</text>
+<rect x="1120.0" y="244.0" width="220.0" height="42.0" fill="#B9C98A"/>
+<line x1="1318.0" y1="265.0" x2="1362.1" y2="265.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1372.1" y="273.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">55.0%</text>
+<text x="1100.0" y="372.2" font-size="29" text-anchor="end" fill="#1B2430">Role permission</text>
+<rect x="1120.0" y="316.0" width="38.4" height="42.0" fill="#0E8584"/>
+<line x1="1146.1" y1="337.0" x2="1170.9" y2="337.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1180.9" y="345.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">9.6%</text>
+<rect x="1120.0" y="364.0" width="2.0" height="42.0" fill="#B9C98A"/>
+<line x1="1120.6" y1="385.0" x2="1121.3" y2="385.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1131.3" y="393.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">0.2%</text>
+<text x="1100.0" y="492.2" font-size="29" text-anchor="end" fill="#1B2430">Task mandate</text>
+<rect x="1120.0" y="436.0" width="292.1" height="42.0" fill="#0E8584"/>
+<line x1="1390.2" y1="457.0" x2="1432.6" y2="457.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1442.6" y="465.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">73.0%</text>
+<rect x="1120.0" y="484.0" width="14.3" height="42.0" fill="#B9C98A"/>
+<line x1="1130.7" y1="505.0" x2="1138.6" y2="505.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1148.6" y="513.5" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">3.6%</text>
+<text x="1100.0" y="594.8" font-size="29" text-anchor="end" fill="#1B2430">Task mandate plus value</text>
+<text x="1100.0" y="629.5" font-size="29" text-anchor="end" fill="#1B2430">limits</text>
+<rect x="1120.0" y="556.0" width="338.3" height="42.0" fill="#0E8584"/>
+<line x1="1443.8" y1="577.0" x2="1471.7" y2="577.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1481.7" y="585.5" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">84.6%</text>
+<rect x="1120.0" y="604.0" width="38.6" height="42.0" fill="#B9C98A"/>
+<line x1="1149.2" y1="625.0" x2="1169.0" y2="625.0" stroke="#1B2430" stroke-width="3"/>
+<text x="1179.0" y="633.5" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">9.7%</text></svg>

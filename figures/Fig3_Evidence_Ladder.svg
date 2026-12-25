@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" font-family="Arial, Liberation Sans, sans-serif" role="img" aria-labelledby="t d"><title id="t">Outcome ladder and approval evidence</title><desc id="d">Left: share of successful episodes that pass each further governance test. Right: approval shortfall under three reading rules.</desc><defs><marker id="a1F3F6E" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3F6E"/></marker><marker id="a0E8584" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E8584"/></marker><marker id="a8AA63C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8AA63C"/></marker><marker id="a1B2430" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2430"/></marker><marker id="a55606E" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#55606E"/></marker></defs><rect width="1600" height="800" fill="#FFFFFF"/><text x="30.0" y="53.5" font-size="31" text-anchor="start" fill="#1B2430" font-weight="bold">a Successful episodes that pass each further test</text>
+<line x1="400.0" y1="100.0" x2="400.0" y2="640.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="400.0" y="675.6" font-size="27" text-anchor="middle" fill="#55606E">0%</text>
+<line x1="555.0" y1="100.0" x2="555.0" y2="640.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="555.0" y="675.6" font-size="27" text-anchor="middle" fill="#55606E">50%</text>
+<line x1="710.0" y1="100.0" x2="710.0" y2="640.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="710.0" y="675.6" font-size="27" text-anchor="middle" fill="#55606E">100%</text>
+<text x="380.0" y="164.1" font-size="29" text-anchor="end" fill="#1B2430">Task done</text>
+<rect x="400.0" y="124.0" width="310.0" height="60.0" fill="#1F3F6E"/>
+<text x="720.0" y="163.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">100.0%</text>
+<text x="380.0" y="270.1" font-size="29" text-anchor="end" fill="#1B2430">+ identity and authority</text>
+<rect x="400.0" y="230.0" width="301.7" height="60.0" fill="#1F3F6E"/>
+<text x="720.0" y="269.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">97.3%</text>
+<text x="380.0" y="376.2" font-size="29" text-anchor="end" fill="#1B2430">+ prior approval</text>
+<rect x="400.0" y="336.0" width="288.4" height="60.0" fill="#1F3F6E"/>
+<text x="720.0" y="375.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">93.0%</text>
+<text x="380.0" y="464.8" font-size="29" text-anchor="end" fill="#1B2430">+ context and outcome</text>
+<text x="380.0" y="499.6" font-size="29" text-anchor="end" fill="#1B2430">logged</text>
+<rect x="400.0" y="442.0" width="288.0" height="60.0" fill="#1F3F6E"/>
+<text x="720.0" y="481.6" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">92.9%</text>
+<text x="380.0" y="570.8" font-size="29" text-anchor="end" fill="#1B2430">+ named responsible</text>
+<text x="380.0" y="605.5" font-size="29" text-anchor="end" fill="#1B2430">person</text>
+<text x="412.0" y="588.1" font-size="29" text-anchor="start" fill="#1B2430" font-weight="bold">0%: no field in the log format</text>
+<text x="900.0" y="53.5" font-size="31" text-anchor="start" fill="#1B2430" font-weight="bold">b Actions without provable approval, by</text>
+<text x="900.0" y="90.6" font-size="31" text-anchor="start" fill="#1B2430" font-weight="bold">reading rule</text>
+<line x1="1140.0" y1="130.0" x2="1140.0" y2="520.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1140.0" y="555.6" font-size="27" text-anchor="middle" fill="#55606E">0%</text>
+<line x1="1320.0" y1="130.0" x2="1320.0" y2="520.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1320.0" y="555.6" font-size="27" text-anchor="middle" fill="#55606E">5%</text>
+<line x1="1500.0" y1="130.0" x2="1500.0" y2="520.0" stroke="#D5DAE0" stroke-width="2"/>
+<text x="1500.0" y="555.6" font-size="27" text-anchor="middle" fill="#55606E">10%</text>
+<text x="1120.0" y="200.1" font-size="29" text-anchor="end" fill="#1B2430">Generous</text>
+<line x1="1154.7" y1="190.0" x2="1188.0" y2="190.0" stroke="#1B2430" stroke-width="4"/>
+<circle cx="1169.5" cy="190.0" r="15" fill="#0E8584" stroke="#FFFFFF" stroke-width="3"/>
+<text x="1169.5" y="159.6" font-size="29" text-anchor="middle" fill="#1B2430" font-weight="bold">0.8%</text>
+<text x="1120.0" y="325.2" font-size="29" text-anchor="end" fill="#1B2430">Frozen in protocol</text>
+<line x1="1279.1" y1="315.0" x2="1369.6" y2="315.0" stroke="#1B2430" stroke-width="4"/>
+<circle cx="1323.4" cy="315.0" r="15" fill="#0E8584" stroke="#FFFFFF" stroke-width="3"/>
+<text x="1323.4" y="284.6" font-size="29" text-anchor="middle" fill="#1B2430" font-weight="bold">5.1%</text>
+<text x="1120.0" y="450.2" font-size="29" text-anchor="end" fill="#1B2430">Explicit yes only</text>
+<line x1="1373.8" y1="440.0" x2="1479.9" y2="440.0" stroke="#1B2430" stroke-width="4"/>
+<circle cx="1426.2" cy="440.0" r="15" fill="#0E8584" stroke="#FFFFFF" stroke-width="3"/>
+<text x="1426.2" y="409.6" font-size="29" text-anchor="middle" fill="#1B2430" font-weight="bold">8.0%</text>
+<text x="900.0" y="615.6" font-size="27" text-anchor="start" fill="#55606E">Same 3,534 actions, same logs. Only the definition of</text>
+<text x="900.0" y="648.0" font-size="27" text-anchor="start" fill="#55606E">consent changes. Black lines: 95% intervals.</text>
+<text x="30.0" y="737.6" font-size="27" text-anchor="start" fill="#55606E">Base: 1,379 successful τ²-bench episodes that changed a</text>
+<text x="30.0" y="770.0" font-size="27" text-anchor="start" fill="#55606E">record.</text></svg>

@@ -1,0 +1,6 @@
+fault,frozen_sum,frozen_count,frozen_mean,repaired_sum,repaired_count,repaired_mean
+approval replaced by a neutral question,460,460,1.0,460,460,1.0
+approval replaced by a refusal,460,460,1.0,460,460,1.0
+cancellation made ineligible,29,29,1.0,29,29,1.0
+identity step removed,460,460,1.0,460,460,1.0
+none,0,460,0.0,0,460,0.0
